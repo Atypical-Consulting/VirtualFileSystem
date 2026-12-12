@@ -54,6 +54,7 @@ public class GitHubLoaderOptionsTests
         options.IncludeExtensions.ShouldContain(".cs");
         options.IncludeExtensions.ShouldContain(".csproj");
         options.IncludeExtensions.ShouldContain(".sln");
+        options.ExcludePatterns.ShouldNotBeNull();
         options.ExcludePatterns.ShouldContain("**/bin/**");
         options.ExcludePatterns.ShouldContain("**/obj/**");
     }

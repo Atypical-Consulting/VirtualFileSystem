@@ -354,7 +354,6 @@
             }
 
             StateService.NotifyDataChanged();
-            StateHasChanged();
         }
         catch (Exception ex)
         {
@@ -367,7 +366,6 @@
         if (CurrentFile != null)
         {
             FileContent = OriginalContent;
-            StateHasChanged();
         }
     }
 

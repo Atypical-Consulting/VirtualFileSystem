@@ -8,6 +8,9 @@ using Atypical.VirtualFileSystem.Providers.Abstractions;
 
 namespace Atypical.VirtualFileSystem.GitHub.Providers;
 
+/// <summary>
+/// Maps between the provider-neutral records of the abstractions package and the GitHub loader's own types.
+/// </summary>
 public static class GitHubProviderAdapters
 {
     /// <summary>

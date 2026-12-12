@@ -3,7 +3,7 @@
 public partial record VFS
 {
     /// <inheritdoc cref="IVirtualFileSystem.TryGetFile(VFSFilePath,out IFileNode?)" />
-    public bool TryGetFile(VFSFilePath filePath, out IFileNode? file)
+    public bool TryGetFile(VFSFilePath filePath, [NotNullWhen(true)] out IFileNode? file)
     {
         try
         {

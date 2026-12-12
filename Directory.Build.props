@@ -1,18 +1,20 @@
 <Project>
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <LangVersion>13</LangVersion>
     <Company>Atypical Consulting SRL</Company>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
   </PropertyGroup>
 
   <!-- Versioning -->
   <!-- https://saebamini.com/how-to-version-your-net-nuget-packages-libraries-and-assemblies-azure-yaml-pipelines-example-using-net-core-cli/ -->
   <PropertyGroup>
-    <Version>0.5.0</Version>
-    <AssemblyVersion>0.5.0</AssemblyVersion>
-    <FileVersion>0.5.0</FileVersion>
-    <InformationalVersion>0.5.0</InformationalVersion>
+    <Version>0.5.0</Version> <!-- x-release-please-version -->
+    <AssemblyVersion>0.5.0</AssemblyVersion> <!-- x-release-please-version -->
+    <FileVersion>0.5.0</FileVersion> <!-- x-release-please-version -->
+    <InformationalVersion>0.5.0</InformationalVersion> <!-- x-release-please-version -->
   </PropertyGroup>
 </Project>

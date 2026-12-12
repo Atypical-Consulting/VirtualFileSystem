@@ -75,7 +75,7 @@ public interface IVirtualFileSystem
     /// <param name="directoryPath">The path of the directory node.</param>
     /// <param name="directory">The directory node.</param>
     /// <returns><c>true</c> if the directory node exists; otherwise, <c>false</c>.</returns>
-    bool TryGetDirectory(VFSDirectoryPath directoryPath, out IDirectoryNode? directory);
+    bool TryGetDirectory(VFSDirectoryPath directoryPath, [NotNullWhen(true)] out IDirectoryNode? directory);
 
     /// <summary>
     ///     Finds all directory nodes that match the specified predicate.
@@ -108,7 +108,7 @@ public interface IVirtualFileSystem
     /// <param name="filePath">The path of the file node.</param>
     /// <param name="file">The file node.</param>
     /// <returns><c>true</c> if the file node exists; otherwise, <c>false</c>.</returns>
-    bool TryGetFile(VFSFilePath filePath, out IFileNode? file);
+    bool TryGetFile(VFSFilePath filePath, [NotNullWhen(true)] out IFileNode? file);
 
     /// <summary>
     ///     Finds all file nodes that match the specified predicate.

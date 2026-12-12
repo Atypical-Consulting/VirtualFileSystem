@@ -1,0 +1,9 @@
+# Line endings do not depend on each contributor's Git settings (ADR 0030); LF matches .editorconfig.
+* text=auto eol=lf
+
+*.png binary
+*.ico binary
+*.jpg binary
+*.gif binary
+*.woff binary
+*.woff2 binary
