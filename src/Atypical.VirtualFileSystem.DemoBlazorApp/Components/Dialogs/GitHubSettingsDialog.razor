@@ -213,7 +213,6 @@
 
         _isValidating = true;
         _errorMessage = null;
-        StateHasChanged();
 
         try
         {
@@ -232,7 +231,6 @@
         finally
         {
             _isValidating = false;
-            StateHasChanged();
         }
     }
 
@@ -247,7 +245,6 @@
     private async Task RefreshRateLimits()
     {
         _isRefreshingRateLimit = true;
-        StateHasChanged();
 
         try
         {
@@ -256,7 +253,6 @@
         finally
         {
             _isRefreshingRateLimit = false;
-            StateHasChanged();
         }
     }
 

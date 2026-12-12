@@ -174,7 +174,6 @@
         IsSearching = true;
         HasSearched = true;
         SearchResults.Clear();
-        StateHasChanged();
 
         try
         {
@@ -202,7 +201,6 @@
         finally
         {
             IsSearching = false;
-            StateHasChanged();
         }
     }
 

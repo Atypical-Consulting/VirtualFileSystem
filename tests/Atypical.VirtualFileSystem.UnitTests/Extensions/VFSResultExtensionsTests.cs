@@ -444,7 +444,7 @@ public class VFSResultExtensionsTests
         // Arrange & Act
         var result = VFSResultExtensions.Execute(() => {
             // Some operation that doesn't throw
-            var x = 1 + 1;
+            _ = 1 + 1;
         });
 
         // Assert

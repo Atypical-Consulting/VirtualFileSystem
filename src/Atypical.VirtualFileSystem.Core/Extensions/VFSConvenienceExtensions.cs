@@ -114,7 +114,7 @@ public static class VFSConvenienceExtensions
     /// <param name="filePath">The file path as a string.</param>
     /// <param name="file">The file node if found.</param>
     /// <returns>True if the file exists, false otherwise.</returns>
-    public static bool TryGetFile(this IVirtualFileSystem vfs, string filePath, out IFileNode? file)
+    public static bool TryGetFile(this IVirtualFileSystem vfs, string filePath, [NotNullWhen(true)] out IFileNode? file)
         => vfs.TryGetFile(new VFSFilePath(filePath), out file);
 
     /// <summary>
@@ -124,7 +124,7 @@ public static class VFSConvenienceExtensions
     /// <param name="directoryPath">The directory path as a string.</param>
     /// <param name="directory">The directory node if found.</param>
     /// <returns>True if the directory exists, false otherwise.</returns>
-    public static bool TryGetDirectory(this IVirtualFileSystem vfs, string directoryPath, out IDirectoryNode? directory)
+    public static bool TryGetDirectory(this IVirtualFileSystem vfs, string directoryPath, [NotNullWhen(true)] out IDirectoryNode? directory)
         => vfs.TryGetDirectory(new VFSDirectoryPath(directoryPath), out directory);
 
     /// <summary>

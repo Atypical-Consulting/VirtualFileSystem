@@ -410,7 +410,6 @@
 
         _isCreating = true;
         _currentStep = PullRequestCreationStep.CheckingPermissions;
-        StateHasChanged();
 
         var createInfo = new PullRequestCreateInfo
         {
@@ -438,7 +437,6 @@
             Toast.ShowSuccess($"Pull request #{_result.PullRequestNumber} created successfully!");
         }
 
-        StateHasChanged();
     }
 
     private async Task SimulateProgress()
@@ -471,7 +469,6 @@
         if (_uploadChanges.Count == 0) return;
 
         _isCreating = true;
-        StateHasChanged();
 
         try
         {
@@ -494,7 +491,6 @@
         finally
         {
             _isCreating = false;
-            StateHasChanged();
         }
     }
 
@@ -502,7 +498,6 @@
     {
         _result = null;
         _isCreating = false;
-        StateHasChanged();
     }
 
     private async Task Close()

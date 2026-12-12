@@ -81,7 +81,14 @@
         if (firstRender)
         {
             _jsRef = DotNetObjectReference.Create(this);
-            await JS.InvokeVoidAsync("cloudDrive.keyboard.registerUndoRedo", _jsRef);
+            try
+            {
+                await JS.InvokeVoidAsync("cloudDrive.keyboard.registerUndoRedo", _jsRef);
+            }
+            catch (JSDisconnectedException)
+            {
+                // The circuit closed before the first render finished: nothing left to register.
+            }
         }
     }
 
