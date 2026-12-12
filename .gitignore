@@ -365,3 +365,6 @@ MigrationBackup/
 .security-key
 logs/security/
 .auto-claude/.env
+
+# local-ci (act) secrets — never committed (ADR 0038)
+.secrets
