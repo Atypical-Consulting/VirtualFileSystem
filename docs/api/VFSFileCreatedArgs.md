@@ -23,3 +23,7 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 | [MessageWithMarkup](VFSFileCreatedArgs.MessageWithMarkup.md 'Atypical\.VirtualFileSystem\.Core\.VFSFileCreatedArgs\.MessageWithMarkup') | Gets the message with markup\. |
 | [Path](VFSFileCreatedArgs.Path.md 'Atypical\.VirtualFileSystem\.Core\.VFSFileCreatedArgs\.Path') | Gets the path of the created file\. |
 | [Timestamp](VFSFileCreatedArgs.Timestamp.md 'Atypical\.VirtualFileSystem\.Core\.VFSFileCreatedArgs\.Timestamp') | Gets the timestamp when the file was created\. |
+
+| Methods | |
+| :--- | :--- |
+| [ToString\(\)](VFSFileCreatedArgs.ToString().md 'Atypical\.VirtualFileSystem\.Core\.VFSFileCreatedArgs\.ToString\(\)') | Returns a string that represents the current object\. |

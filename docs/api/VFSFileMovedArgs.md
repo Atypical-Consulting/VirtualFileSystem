@@ -23,3 +23,7 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 | [MessageWithMarkup](VFSFileMovedArgs.MessageWithMarkup.md 'Atypical\.VirtualFileSystem\.Core\.VFSFileMovedArgs\.MessageWithMarkup') | Gets the message with markup\. |
 | [SourcePath](VFSFileMovedArgs.SourcePath.md 'Atypical\.VirtualFileSystem\.Core\.VFSFileMovedArgs\.SourcePath') | Gets the source path of the moved file\. |
 | [Timestamp](VFSFileMovedArgs.Timestamp.md 'Atypical\.VirtualFileSystem\.Core\.VFSFileMovedArgs\.Timestamp') | Gets the timestamp when the file was moved\. |
+
+| Methods | |
+| :--- | :--- |
+| [ToString\(\)](VFSFileMovedArgs.ToString().md 'Atypical\.VirtualFileSystem\.Core\.VFSFileMovedArgs\.ToString\(\)') | Returns a string that represents the current object\. |

@@ -72,6 +72,7 @@ M:Atypical.VirtualFileSystem.Core.VFSPath.Equals(Atypical.VirtualFileSystem.Core
 M:Atypical.VirtualFileSystem.Core.VFSPath.GetAbsoluteParentPath(System.Int32)|VFSPath.GetAbsoluteParentPath(int).md|GetAbsoluteParentPath(int)
 M:Atypical.VirtualFileSystem.Core.VFSPath.IsMatch(System.Text.RegularExpressions.Regex)|VFSPath.IsMatch(Regex).md|IsMatch(Regex)
 M:Atypical.VirtualFileSystem.Core.VFSPath.GetHashCode|VFSPath.GetHashCode().md|GetHashCode()
+M:Atypical.VirtualFileSystem.Core.VFSPath.CompareTo(System.Object)|VFSPath.CompareTo(object).md|CompareTo(object)
 M:Atypical.VirtualFileSystem.Core.VFSPath.StartsWith(System.String)|VFSPath.StartsWith(string).md|StartsWith(string)
 T:Atypical.VirtualFileSystem.Core.VFSPath|VFSPath.md|VFSPath
 M:Atypical.VirtualFileSystem.Core.VFSRootPath.#ctor|VFSRootPath.VFSRootPath().md|VFSRootPath()
@@ -208,6 +209,7 @@ P:Atypical.VirtualFileSystem.Core.VFSDirectoryCreatedArgs.MessageTemplate|VFSDir
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryCreatedArgs.Message|VFSDirectoryCreatedArgs.Message.md|Message
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryCreatedArgs.MessageWithMarkup|VFSDirectoryCreatedArgs.MessageWithMarkup.md|MessageWithMarkup
 M:Atypical.VirtualFileSystem.Core.VFSDirectoryCreatedArgs.#ctor(Atypical.VirtualFileSystem.Core.VFSDirectoryPath)|VFSDirectoryCreatedArgs.VFSDirectoryCreatedArgs(VFSDirectoryPath).md|VFSDirectoryCreatedArgs(VFSDirectoryPath)
+M:Atypical.VirtualFileSystem.Core.VFSDirectoryCreatedArgs.ToString|VFSDirectoryCreatedArgs.ToString().md|ToString()
 T:Atypical.VirtualFileSystem.Core.VFSDirectoryCreatedArgs|VFSDirectoryCreatedArgs.md|VFSDirectoryCreatedArgs
 P:Atypical.VirtualFileSystem.Core.VFSFileCreatedArgs.Path|VFSFileCreatedArgs.Path.md|Path
 P:Atypical.VirtualFileSystem.Core.VFSFileCreatedArgs.Content|VFSFileCreatedArgs.Content.md|Content
@@ -216,6 +218,7 @@ P:Atypical.VirtualFileSystem.Core.VFSFileCreatedArgs.MessageTemplate|VFSFileCrea
 P:Atypical.VirtualFileSystem.Core.VFSFileCreatedArgs.Message|VFSFileCreatedArgs.Message.md|Message
 P:Atypical.VirtualFileSystem.Core.VFSFileCreatedArgs.MessageWithMarkup|VFSFileCreatedArgs.MessageWithMarkup.md|MessageWithMarkup
 M:Atypical.VirtualFileSystem.Core.VFSFileCreatedArgs.#ctor(Atypical.VirtualFileSystem.Core.VFSFilePath,System.String)|VFSFileCreatedArgs.VFSFileCreatedArgs(VFSFilePath,string).md|VFSFileCreatedArgs(VFSFilePath, string)
+M:Atypical.VirtualFileSystem.Core.VFSFileCreatedArgs.ToString|VFSFileCreatedArgs.ToString().md|ToString()
 T:Atypical.VirtualFileSystem.Core.VFSFileCreatedArgs|VFSFileCreatedArgs.md|VFSFileCreatedArgs
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs.Path|VFSDirectoryDeletedArgs.Path.md|Path
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs.DeletedNodes|VFSDirectoryDeletedArgs.DeletedNodes.md|DeletedNodes
@@ -225,6 +228,7 @@ P:Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs.Message|VFSDirectoryDe
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs.MessageWithMarkup|VFSDirectoryDeletedArgs.MessageWithMarkup.md|MessageWithMarkup
 M:Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs.#ctor(Atypical.VirtualFileSystem.Core.VFSDirectoryPath)|VFSDirectoryDeletedArgs.VFSDirectoryDeletedArgs.md#Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs.VFSDirectoryDeletedArgs(Atypical.VirtualFileSystem.Core.VFSDirectoryPath)|VFSDirectoryDeletedArgs(VFSDirectoryPath)
 M:Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs.#ctor(Atypical.VirtualFileSystem.Core.VFSDirectoryPath,System.Collections.Immutable.ImmutableArray{Atypical.VirtualFileSystem.Core.VFSNodeSnapshot})|VFSDirectoryDeletedArgs.VFSDirectoryDeletedArgs.md#Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs.VFSDirectoryDeletedArgs(Atypical.VirtualFileSystem.Core.VFSDirectoryPath,System.Collections.Immutable.ImmutableArray_Atypical.VirtualFileSystem.Core.VFSNodeSnapshot_)|VFSDirectoryDeletedArgs(VFSDirectoryPath, ImmutableArray<VFSNodeSnapshot>)
+M:Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs.ToString|VFSDirectoryDeletedArgs.ToString().md|ToString()
 T:Atypical.VirtualFileSystem.Core.VFSDirectoryDeletedArgs|VFSDirectoryDeletedArgs.md|VFSDirectoryDeletedArgs
 P:Atypical.VirtualFileSystem.Core.VFSFileDeletedArgs.Path|VFSFileDeletedArgs.Path.md|Path
 P:Atypical.VirtualFileSystem.Core.VFSFileDeletedArgs.Content|VFSFileDeletedArgs.Content.md|Content
@@ -233,6 +237,7 @@ P:Atypical.VirtualFileSystem.Core.VFSFileDeletedArgs.MessageTemplate|VFSFileDele
 P:Atypical.VirtualFileSystem.Core.VFSFileDeletedArgs.Message|VFSFileDeletedArgs.Message.md|Message
 P:Atypical.VirtualFileSystem.Core.VFSFileDeletedArgs.MessageWithMarkup|VFSFileDeletedArgs.MessageWithMarkup.md|MessageWithMarkup
 M:Atypical.VirtualFileSystem.Core.VFSFileDeletedArgs.#ctor(Atypical.VirtualFileSystem.Core.VFSFilePath,System.String)|VFSFileDeletedArgs.VFSFileDeletedArgs(VFSFilePath,string).md|VFSFileDeletedArgs(VFSFilePath, string)
+M:Atypical.VirtualFileSystem.Core.VFSFileDeletedArgs.ToString|VFSFileDeletedArgs.ToString().md|ToString()
 T:Atypical.VirtualFileSystem.Core.VFSFileDeletedArgs|VFSFileDeletedArgs.md|VFSFileDeletedArgs
 P:Atypical.VirtualFileSystem.Core.VFSNodeSnapshot.Path|VFSNodeSnapshot.Path.md|Path
 P:Atypical.VirtualFileSystem.Core.VFSNodeSnapshot.IsDirectory|VFSNodeSnapshot.IsDirectory.md|IsDirectory
@@ -246,6 +251,7 @@ P:Atypical.VirtualFileSystem.Core.VFSDirectoryMovedArgs.MessageTemplate|VFSDirec
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryMovedArgs.Message|VFSDirectoryMovedArgs.Message.md|Message
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryMovedArgs.MessageWithMarkup|VFSDirectoryMovedArgs.MessageWithMarkup.md|MessageWithMarkup
 M:Atypical.VirtualFileSystem.Core.VFSDirectoryMovedArgs.#ctor(Atypical.VirtualFileSystem.Core.VFSDirectoryPath,Atypical.VirtualFileSystem.Core.VFSDirectoryPath)|VFSDirectoryMovedArgs.VFSDirectoryMovedArgs(VFSDirectoryPath,VFSDirectoryPath).md|VFSDirectoryMovedArgs(VFSDirectoryPath, VFSDirectoryPath)
+M:Atypical.VirtualFileSystem.Core.VFSDirectoryMovedArgs.ToString|VFSDirectoryMovedArgs.ToString().md|ToString()
 T:Atypical.VirtualFileSystem.Core.VFSDirectoryMovedArgs|VFSDirectoryMovedArgs.md|VFSDirectoryMovedArgs
 P:Atypical.VirtualFileSystem.Core.VFSFileMovedArgs.SourcePath|VFSFileMovedArgs.SourcePath.md|SourcePath
 P:Atypical.VirtualFileSystem.Core.VFSFileMovedArgs.DestinationPath|VFSFileMovedArgs.DestinationPath.md|DestinationPath
@@ -254,6 +260,7 @@ P:Atypical.VirtualFileSystem.Core.VFSFileMovedArgs.MessageTemplate|VFSFileMovedA
 P:Atypical.VirtualFileSystem.Core.VFSFileMovedArgs.Message|VFSFileMovedArgs.Message.md|Message
 P:Atypical.VirtualFileSystem.Core.VFSFileMovedArgs.MessageWithMarkup|VFSFileMovedArgs.MessageWithMarkup.md|MessageWithMarkup
 M:Atypical.VirtualFileSystem.Core.VFSFileMovedArgs.#ctor(Atypical.VirtualFileSystem.Core.VFSFilePath,Atypical.VirtualFileSystem.Core.VFSFilePath)|VFSFileMovedArgs.VFSFileMovedArgs(VFSFilePath,VFSFilePath).md|VFSFileMovedArgs(VFSFilePath, VFSFilePath)
+M:Atypical.VirtualFileSystem.Core.VFSFileMovedArgs.ToString|VFSFileMovedArgs.ToString().md|ToString()
 T:Atypical.VirtualFileSystem.Core.VFSFileMovedArgs|VFSFileMovedArgs.md|VFSFileMovedArgs
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryRenamedArgs.Path|VFSDirectoryRenamedArgs.Path.md|Path
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryRenamedArgs.OldName|VFSDirectoryRenamedArgs.OldName.md|OldName
@@ -264,6 +271,7 @@ P:Atypical.VirtualFileSystem.Core.VFSDirectoryRenamedArgs.MessageTemplate|VFSDir
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryRenamedArgs.Message|VFSDirectoryRenamedArgs.Message.md|Message
 P:Atypical.VirtualFileSystem.Core.VFSDirectoryRenamedArgs.MessageWithMarkup|VFSDirectoryRenamedArgs.MessageWithMarkup.md|MessageWithMarkup
 M:Atypical.VirtualFileSystem.Core.VFSDirectoryRenamedArgs.#ctor(Atypical.VirtualFileSystem.Core.VFSDirectoryPath,System.String,System.String,Atypical.VirtualFileSystem.Core.VFSDirectoryPath)|VFSDirectoryRenamedArgs.VFSDirectoryRenamedArgs(VFSDirectoryPath,string,string,VFSDirectoryPath).md|VFSDirectoryRenamedArgs(VFSDirectoryPath, string, string, VFSDirectoryPath)
+M:Atypical.VirtualFileSystem.Core.VFSDirectoryRenamedArgs.ToString|VFSDirectoryRenamedArgs.ToString().md|ToString()
 T:Atypical.VirtualFileSystem.Core.VFSDirectoryRenamedArgs|VFSDirectoryRenamedArgs.md|VFSDirectoryRenamedArgs
 P:Atypical.VirtualFileSystem.Core.VFSFileRenamedArgs.Path|VFSFileRenamedArgs.Path.md|Path
 P:Atypical.VirtualFileSystem.Core.VFSFileRenamedArgs.OldName|VFSFileRenamedArgs.OldName.md|OldName
@@ -274,6 +282,7 @@ P:Atypical.VirtualFileSystem.Core.VFSFileRenamedArgs.MessageTemplate|VFSFileRena
 P:Atypical.VirtualFileSystem.Core.VFSFileRenamedArgs.Message|VFSFileRenamedArgs.Message.md|Message
 P:Atypical.VirtualFileSystem.Core.VFSFileRenamedArgs.MessageWithMarkup|VFSFileRenamedArgs.MessageWithMarkup.md|MessageWithMarkup
 M:Atypical.VirtualFileSystem.Core.VFSFileRenamedArgs.#ctor(Atypical.VirtualFileSystem.Core.VFSFilePath,System.String,System.String,Atypical.VirtualFileSystem.Core.VFSFilePath)|VFSFileRenamedArgs.VFSFileRenamedArgs(VFSFilePath,string,string,VFSFilePath).md|VFSFileRenamedArgs(VFSFilePath, string, string, VFSFilePath)
+M:Atypical.VirtualFileSystem.Core.VFSFileRenamedArgs.ToString|VFSFileRenamedArgs.ToString().md|ToString()
 T:Atypical.VirtualFileSystem.Core.VFSFileRenamedArgs|VFSFileRenamedArgs.md|VFSFileRenamedArgs
 P:Atypical.VirtualFileSystem.Core.VFSEventArgs.MessageTemplate|VFSEventArgs.MessageTemplate.md|MessageTemplate
 P:Atypical.VirtualFileSystem.Core.VFSEventArgs.Message|VFSEventArgs.Message.md|Message
@@ -334,13 +343,21 @@ P:Atypical.VirtualFileSystem.Core.Extensions.FileInfo.SizeString|FileInfo.SizeSt
 P:Atypical.VirtualFileSystem.Core.Extensions.FileInfo.FileType|FileInfo.FileType.md|FileType
 M:Atypical.VirtualFileSystem.Core.Extensions.FileInfo.#ctor(System.String,System.Boolean,System.Int64,System.DateTime,System.DateTime)|FileInfo.FileInfo(string,bool,long,DateTime,DateTime).md|FileInfo(string, bool, long, DateTime, DateTime)
 T:Atypical.VirtualFileSystem.Core.Extensions.FileInfo|FileInfo.md|FileInfo
-M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.CreateFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IDictionary{System.String,System.String},System.Boolean)|VFSBulkExtensions.CreateFiles(thisIVirtualFileSystem,IDictionary_string,string_,bool).md|CreateFiles(this IVirtualFileSystem, IDictionary<string,string>, bool)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.CreateFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,System.String}},System.Boolean)|VFSBulkExtensions.CreateFiles.md#Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.CreateFiles(thisAtypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable_(stringpath,stringcontent)_,bool)|CreateFiles(this IVirtualFileSystem, IEnumerable<(string path,string content)>, bool)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.CreateFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IDictionary{System.String,System.String},System.Boolean)|VFSBulkExtensions.CreateFiles.md#Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.CreateFiles(thisAtypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IDictionary_string,string_,bool)|CreateFiles(this IVirtualFileSystem, IDictionary<string,string>, bool)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.TryCreateFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,System.String}},System.Boolean)|VFSBulkExtensions.TryCreateFiles(thisIVirtualFileSystem,IEnumerable_(stringpath,stringcontent)_,bool).md|TryCreateFiles(this IVirtualFileSystem, IEnumerable<(string path,string content)>, bool)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.CreateDirectories(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.String},System.Boolean)|VFSBulkExtensions.CreateDirectories(thisIVirtualFileSystem,IEnumerable_string_,bool).md|CreateDirectories(this IVirtualFileSystem, IEnumerable<string>, bool)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.TryCreateDirectories(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.String},System.Boolean)|VFSBulkExtensions.TryCreateDirectories(thisIVirtualFileSystem,IEnumerable_string_,bool).md|TryCreateDirectories(this IVirtualFileSystem, IEnumerable<string>, bool)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.DeleteFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.String})|VFSBulkExtensions.DeleteFiles(thisIVirtualFileSystem,IEnumerable_string_).md|DeleteFiles(this IVirtualFileSystem, IEnumerable<string>)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.TryDeleteFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.String})|VFSBulkExtensions.TryDeleteFiles(thisIVirtualFileSystem,IEnumerable_string_).md|TryDeleteFiles(this IVirtualFileSystem, IEnumerable<string>)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.DeleteDirectories(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.String})|VFSBulkExtensions.DeleteDirectories(thisIVirtualFileSystem,IEnumerable_string_).md|DeleteDirectories(this IVirtualFileSystem, IEnumerable<string>)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.TryDeleteDirectories(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.String})|VFSBulkExtensions.TryDeleteDirectories(thisIVirtualFileSystem,IEnumerable_string_).md|TryDeleteDirectories(this IVirtualFileSystem, IEnumerable<string>)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.MoveFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,System.String}},System.Boolean)|VFSBulkExtensions.MoveFiles(thisIVirtualFileSystem,IEnumerable_(stringsource,stringdestination)_,bool).md|MoveFiles(this IVirtualFileSystem, IEnumerable<(string source,string destination)>, bool)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.TryMoveFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,System.String}},System.Boolean)|VFSBulkExtensions.TryMoveFiles(thisIVirtualFileSystem,IEnumerable_(stringsource,stringdestination)_,bool).md|TryMoveFiles(this IVirtualFileSystem, IEnumerable<(string source,string destination)>, bool)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.CopyFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,System.String}},System.Boolean)|VFSBulkExtensions.CopyFiles(thisIVirtualFileSystem,IEnumerable_(stringsource,stringdestination)_,bool).md|CopyFiles(this IVirtualFileSystem, IEnumerable<(string source,string destination)>, bool)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.TryCopyFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,System.String}},System.Boolean)|VFSBulkExtensions.TryCopyFiles(thisIVirtualFileSystem,IEnumerable_(stringsource,stringdestination)_,bool).md|TryCopyFiles(this IVirtualFileSystem, IEnumerable<(string source,string destination)>, bool)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.UpdateFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,System.String}})|VFSBulkExtensions.UpdateFiles(thisIVirtualFileSystem,IEnumerable_(stringpath,stringcontent)_).md|UpdateFiles(this IVirtualFileSystem, IEnumerable<(string path,string content)>)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.TryUpdateFiles(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,System.String}})|VFSBulkExtensions.TryUpdateFiles(thisIVirtualFileSystem,IEnumerable_(stringpath,stringcontent)_).md|TryUpdateFiles(this IVirtualFileSystem, IEnumerable<(string path,string content)>)
 T:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions|VFSBulkExtensions.md|VFSBulkExtensions
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSConvenienceExtensions.CreateFile(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.String,System.String)|VFSConvenienceExtensions.CreateFile(thisIVirtualFileSystem,string,string).md|CreateFile(this IVirtualFileSystem, string, string)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSConvenienceExtensions.CreateDirectory(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.String)|VFSConvenienceExtensions.CreateDirectory(thisIVirtualFileSystem,string).md|CreateDirectory(this IVirtualFileSystem, string)
@@ -390,6 +407,7 @@ M:Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.CopyFileResult(
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.CopyDirectoryResult(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.String,System.String)|VFSResultExtensions.CopyDirectoryResult(thisIVirtualFileSystem,string,string).md|CopyDirectoryResult(this IVirtualFileSystem, string, string)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.RenameFileResult(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.String,System.String)|VFSResultExtensions.RenameFileResult(thisIVirtualFileSystem,string,string).md|RenameFileResult(this IVirtualFileSystem, string, string)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.RenameDirectoryResult(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.String,System.String)|VFSResultExtensions.RenameDirectoryResult(thisIVirtualFileSystem,string,string).md|RenameDirectoryResult(this IVirtualFileSystem, string, string)
+M:Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.CreateFilesResult(Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem,System.Collections.Generic.IEnumerable{System.ValueTuple{System.String,System.String}},System.Boolean)|VFSResultExtensions.CreateFilesResult(thisIVirtualFileSystem,IEnumerable_(stringpath,stringcontent)_,bool).md|CreateFilesResult(this IVirtualFileSystem, IEnumerable<(string path,string content)>, bool)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.Execute(System.Action)|VFSResultExtensions.Execute.md#Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.Execute(System.Action)|Execute(Action)
 M:Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.Execute``1(System.Func{``0})|VFSResultExtensions.Execute.md#Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.Execute_T_(System.Func_T_)|Execute<T>(Func<T>)
 T:Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions|VFSResultExtensions.md|VFSResultExtensions
@@ -487,6 +505,7 @@ T:Atypical.VirtualFileSystem.Core.Contracts.IVFSRename|IVFSRename.md|IVFSRename
 ?:Atypical.VirtualFileSystem.Core.VFS.FindDirectories|VFS.FindDirectories.md|FindDirectories
 ?:Atypical.VirtualFileSystem.Core.VFS.FindFiles|VFS.FindFiles.md|FindFiles
 ?:Atypical.VirtualFileSystem.Core.ChangeHistory.Dispose|ChangeHistory.Dispose.md|Dispose
+?:Atypical.VirtualFileSystem.Core.Extensions.VFSBulkExtensions.CreateFiles|VFSBulkExtensions.CreateFiles.md|CreateFiles
 ?:Atypical.VirtualFileSystem.Core.Extensions.VFSResultExtensions.Execute|VFSResultExtensions.Execute.md|Execute
 ?:Atypical.VirtualFileSystem.Core.Extensions.VFSSearchExtensions.WithNameContaining|VFSSearchExtensions.WithNameContaining.md|WithNameContaining
 ?:Atypical.VirtualFileSystem.Core.Contracts.IVirtualFileSystem.FindDirectories|IVirtualFileSystem.FindDirectories.md|FindDirectories

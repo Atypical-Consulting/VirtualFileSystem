@@ -32,6 +32,7 @@ Implements [System\.IComparable](https://learn.microsoft.com/en-us/dotnet/api/sy
 
 | Methods | |
 | :--- | :--- |
+| [CompareTo\(object\)](VFSPath.CompareTo(object).md 'Atypical\.VirtualFileSystem\.Core\.VFSPath\.CompareTo\(object\)') | Compares the current instance with another object of the same type and returns an integer that indicates whether the current instance precedes, follows, or occurs in the same position in the sort order as the other object\. |
 | [Equals\(VFSPath\)](VFSPath.Equals(VFSPath).md 'Atypical\.VirtualFileSystem\.Core\.VFSPath\.Equals\(Atypical\.VirtualFileSystem\.Core\.VFSPath\)') | Indicates whether the current object is equal to another object of the same type\. |
 | [GetAbsoluteParentPath\(int\)](VFSPath.GetAbsoluteParentPath(int).md 'Atypical\.VirtualFileSystem\.Core\.VFSPath\.GetAbsoluteParentPath\(int\)') | Gets the absolute path of the parent directory with depth [depthFromRoot](VFSPath.GetAbsoluteParentPath(int).md#Atypical.VirtualFileSystem.Core.VFSPath.GetAbsoluteParentPath(int).depthFromRoot 'Atypical\.VirtualFileSystem\.Core\.VFSPath\.GetAbsoluteParentPath\(int\)\.depthFromRoot')\. The root directory has a depth of 0\. The depth of a file is the depth of its parent directory plus one\. The depth of a directory is the depth of its parent directory plus one\. |
 | [GetHashCode\(\)](VFSPath.GetHashCode().md 'Atypical\.VirtualFileSystem\.Core\.VFSPath\.GetHashCode\(\)') | Serves as the default hash function\. |
