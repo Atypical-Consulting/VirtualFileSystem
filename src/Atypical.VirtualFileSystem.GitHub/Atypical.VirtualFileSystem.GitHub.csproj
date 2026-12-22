@@ -41,20 +41,13 @@
             GitHub repository loading extension for Atypical.VirtualFileSystem.
             Load GitHub repositories directly into the Virtual File System for browsing and manipulation.
         </Description>
-        <PackageTags>virtual filesystem;github;repository;octokit;net10</PackageTags>
-        <Copyright>Copyright (c) 2022-2025 Atypical Consulting SRL</Copyright>
+        <PackageTags>virtual filesystem;github;repository;octokit</PackageTags>
+        <Copyright>Copyright (c) 2022-2026 Atypical Consulting SRL</Copyright>
         <PackageProjectUrl>https://github.com/Atypical-Consulting/VirtualFileSystem</PackageProjectUrl>
         <RepositoryUrl>https://github.com/Atypical-Consulting/VirtualFileSystem.git</RepositoryUrl>
         <RepositoryType>git</RepositoryType>
-        <RepositoryBranch>main</RepositoryBranch>
-        <PackageReleaseNotes>
-            ## Initial Release
-
-            - Load GitHub repositories into VFS
-            - Support for authentication and rate limiting
-            - Configurable file filtering
-            - Eager, Lazy, and MetadataOnly loading strategies
-        </PackageReleaseNotes>
+        <RepositoryBranch>dev</RepositoryBranch>
+        <PackageReleaseNotes>https://github.com/Atypical-Consulting/VirtualFileSystem/blob/dev/CHANGELOG.md</PackageReleaseNotes>
         <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
         <PackageLanguage>en-US</PackageLanguage>
     </PropertyGroup>

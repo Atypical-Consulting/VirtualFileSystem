@@ -33,9 +33,9 @@ dotnet build src/Atypical.VirtualFileSystem.Core/
 
 ### Requirements
 - Package versions live in the root Directory.Packages.props (central package management), never in a csproj
-- .NET SDK 10.0.x (pinned by global.json; rollForward latestMinor)
-- Class libraries multi-target .NET 9.0 and .NET 10.0 (see Directory.Build.props);
-  the Blazor demo app and Benchmarks project target .NET 10.0 only
+- .NET SDK 11.0.x (pinned by global.json; rollForward latestMinor)
+- Class libraries multi-target .NET 10.0 and .NET 11.0 (in their csproj);
+  the Blazor demo app and Benchmarks project target .NET 11.0 only
 - C# 13 (`LangVersion` 13) with latest language features
 
 ## Architecture Overview

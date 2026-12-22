@@ -2,7 +2,8 @@ name: Release
 
 # release-please keeps a release pull request up to date from the Conventional Commits on dev (ADR 0003).
 # Merging it bumps Directory.Build.props, writes CHANGELOG.md, tags vX.Y.Z and creates the GitHub release.
-# A tag created with GITHUB_TOKEN does not trigger publish-to-nuget.yml: publishing stays a separate step.
+# A tag created with GITHUB_TOKEN triggers no workflow, so the last step starts publish-to-nuget.yml on it:
+# merging the release pull request publishes to nuget.org.
 on:
   push:
     branches: [dev]
@@ -21,8 +22,16 @@ jobs:
       contents: write
       pull-requests: write
       issues: write
+      actions: write # start publish-to-nuget.yml
     steps:
       - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        id: release
         with:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
+      - name: Publish the release to NuGet
+        if: steps.release.outputs.release_created == 'true'
+        run: gh workflow run publish-to-nuget.yml --repo "$GITHUB_REPOSITORY" --ref "$TAG"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag_name }}

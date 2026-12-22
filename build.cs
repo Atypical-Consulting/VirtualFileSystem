@@ -25,7 +25,12 @@ internal partial class RepoBuild(string[] args) : IsotopeBuild(args)
     private Cmd Test() => DotNet.Test(Solution, Configuration, noBuild: true, extra: ["--collect", "XPlat Code Coverage"]);
 
     [Target, After(nameof(Compile))]
-    private Cmd[] Pack() => [PackOne("Atypical.VirtualFileSystem.Core"), PackOne("Atypical.VirtualFileSystem.GitHub")];
+    private Cmd[] Pack() =>
+    [
+        PackOne("Atypical.VirtualFileSystem.Core"),
+        PackOne("Atypical.VirtualFileSystem.Providers.Abstractions"), // GitHub depends on it
+        PackOne("Atypical.VirtualFileSystem.GitHub"),
+    ];
 
     private Cmd PackOne(string project) =>
         DotNet.Pack($"src/{project}/{project}.csproj", Configuration, noBuild: true, output: "artifacts", extra: VersionArgs);

@@ -42,18 +42,13 @@
         When writing applications in .NET, you often need to write or read the contents of a file. .NET provides `System.IO` namespace dedicated to this purpose. But how do we deal with the filesystem when testing our code?
         "Virtual File System" is an attempt to solve this problem. Currently, this library is at an early stage of development. If you need additional functionality, I invite you to open an issue to discuss it.
       </Description>
-      <PackageTags>virtual filesystem;testing;core;net10</PackageTags>
-      <Copyright>Copyright (c) 2022-2025 Atypical Consulting SRL</Copyright>
+      <PackageTags>virtual filesystem;testing;core</PackageTags>
+      <Copyright>Copyright (c) 2022-2026 Atypical Consulting SRL</Copyright>
       <PackageProjectUrl>https://github.com/Atypical-Consulting/VirtualFileSystem</PackageProjectUrl>
       <RepositoryUrl>https://github.com/Atypical-Consulting/VirtualFileSystem.git</RepositoryUrl>
       <RepositoryType>git</RepositoryType>
-      <RepositoryBranch>main</RepositoryBranch>
-      <PackageReleaseNotes>
-        ## Changes
-
-        - Add support for .NET 10.0
-        - Drop support for .NET 8.0
-      </PackageReleaseNotes>
+      <RepositoryBranch>dev</RepositoryBranch>
+      <PackageReleaseNotes>https://github.com/Atypical-Consulting/VirtualFileSystem/blob/dev/CHANGELOG.md</PackageReleaseNotes>
       <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
       <PackageLanguage>en-US</PackageLanguage>
     </PropertyGroup>

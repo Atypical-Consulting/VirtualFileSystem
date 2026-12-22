@@ -4,6 +4,9 @@ on:
   push:
     tags:
       - v*
+  # release-please.yml starts it on the tag it has just created. Started on a branch, it is a dry run:
+  # it tests and packs, and the login and push steps are skipped.
+  workflow_dispatch:
 
 jobs:
   test:
@@ -55,16 +58,17 @@ jobs:
 
       # Trusted Publishing: exchanges the OIDC token for a NuGet key valid ~1 hour, so no
       # long-lived secret is stored. Requires a Trusted Publishing policy on nuget.org covering
-      # Atypical.VirtualFileSystem and Atypical.VirtualFileSystem.GitHub, naming this repository
-      # and publish-to-nuget.yml, plus the NUGET_USER secret (the nuget.org profile name).
+      # the three packages that build.cs packs, naming this repository and publish-to-nuget.yml, plus the NUGET_USER secret (the nuget.org profile name).
       - name: NuGet login (OIDC -> short-lived key)
         id: nuget-login
+        if: github.ref_type == 'tag'
         uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0
         with:
           user: ${{ secrets.NUGET_USER }}
 
       # Also sends the .snupkg that sits beside each package (ADR 0045).
       - name: Publish to NuGet
+        if: github.ref_type == 'tag'
         run: |
           dotnet nuget push "./artifacts/*.nupkg" \
             --api-key "${{ steps.nuget-login.outputs.NUGET_API_KEY }}" \
