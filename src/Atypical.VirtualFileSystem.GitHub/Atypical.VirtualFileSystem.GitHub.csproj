@@ -5,6 +5,8 @@
         <TargetFramework></TargetFramework>
         <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
         <IsAotCompatible>true</IsAotCompatible>
+        <!-- Last version on nuget.org: packing fails when the public API breaks against it (ADR 0044). Raise it after each release. -->
+        <PackageValidationBaselineVersion>0.6.0</PackageValidationBaselineVersion>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
     </PropertyGroup>
