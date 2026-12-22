@@ -25,3 +25,7 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 | [OldName](VFSDirectoryRenamedArgs.OldName.md 'Atypical\.VirtualFileSystem\.Core\.VFSDirectoryRenamedArgs\.OldName') | Gets the old name of the renamed directory\. |
 | [Path](VFSDirectoryRenamedArgs.Path.md 'Atypical\.VirtualFileSystem\.Core\.VFSDirectoryRenamedArgs\.Path') | Gets the old path of the renamed directory\. |
 | [Timestamp](VFSDirectoryRenamedArgs.Timestamp.md 'Atypical\.VirtualFileSystem\.Core\.VFSDirectoryRenamedArgs\.Timestamp') | Gets the timestamp when the directory was renamed\. |
+
+| Methods | |
+| :--- | :--- |
+| [ToString\(\)](VFSDirectoryRenamedArgs.ToString().md 'Atypical\.VirtualFileSystem\.Core\.VFSDirectoryRenamedArgs\.ToString\(\)') | Returns a string that represents the current object\. |

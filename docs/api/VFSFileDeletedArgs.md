@@ -23,3 +23,7 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 | [MessageWithMarkup](VFSFileDeletedArgs.MessageWithMarkup.md 'Atypical\.VirtualFileSystem\.Core\.VFSFileDeletedArgs\.MessageWithMarkup') | Gets the message with markup\. |
 | [Path](VFSFileDeletedArgs.Path.md 'Atypical\.VirtualFileSystem\.Core\.VFSFileDeletedArgs\.Path') | Gets the path of the deleted file\. |
 | [Timestamp](VFSFileDeletedArgs.Timestamp.md 'Atypical\.VirtualFileSystem\.Core\.VFSFileDeletedArgs\.Timestamp') | Gets the timestamp when the file was deleted\. |
+
+| Methods | |
+| :--- | :--- |
+| [ToString\(\)](VFSFileDeletedArgs.ToString().md 'Atypical\.VirtualFileSystem\.Core\.VFSFileDeletedArgs\.ToString\(\)') | Returns a string that represents the current object\. |

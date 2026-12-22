@@ -24,3 +24,7 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 | [MessageWithMarkup](VFSDirectoryDeletedArgs.MessageWithMarkup.md 'Atypical\.VirtualFileSystem\.Core\.VFSDirectoryDeletedArgs\.MessageWithMarkup') | Gets the message with markup\. |
 | [Path](VFSDirectoryDeletedArgs.Path.md 'Atypical\.VirtualFileSystem\.Core\.VFSDirectoryDeletedArgs\.Path') | Gets the path of the deleted directory\. |
 | [Timestamp](VFSDirectoryDeletedArgs.Timestamp.md 'Atypical\.VirtualFileSystem\.Core\.VFSDirectoryDeletedArgs\.Timestamp') | Gets the timestamp when the directory was deleted\. |
+
+| Methods | |
+| :--- | :--- |
+| [ToString\(\)](VFSDirectoryDeletedArgs.ToString().md 'Atypical\.VirtualFileSystem\.Core\.VFSDirectoryDeletedArgs\.ToString\(\)') | Returns a string that represents the current object\. |
