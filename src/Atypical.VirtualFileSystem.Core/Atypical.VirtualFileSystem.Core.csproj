@@ -4,6 +4,7 @@
         <!-- Libraries multi-target here (ADR 0001); the empty TargetFramework stops the root props from forcing a single target. -->
         <TargetFramework></TargetFramework>
         <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+        <IsAotCompatible>true</IsAotCompatible>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
         <DefaultDocumentationFolder>../../docs/api</DefaultDocumentationFolder>
@@ -20,18 +21,18 @@
     
     <!-- Development dependencies -->
     <ItemGroup>
-      <PackageReference Include="DefaultDocumentation" Version="1.2.5">
+      <PackageReference Include="DefaultDocumentation">
         <PrivateAssets>all</PrivateAssets>
         <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       </PackageReference>
-      <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+      <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
     </ItemGroup>
 
     <!-- NuGet metadata -->
     <PropertyGroup>
       <PackageId>Atypical.VirtualFileSystem</PackageId>
       <PackageIcon>Logo.png</PackageIcon>
-      <PackageLicenseFile>LICENSE</PackageLicenseFile>
+      <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
       <PackageReadmeFile>README.md</PackageReadmeFile>
       <Authors>Philippe Matray</Authors>
       <Company>Atypical Consulting SRL</Company>

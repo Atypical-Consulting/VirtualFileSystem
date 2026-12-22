@@ -3,7 +3,7 @@
     <RootNamespace>Atypical.VirtualFileSystem.Ftp</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="FluentFTP" Version="55.1.0" />
+    <PackageReference Include="FluentFTP" />
     <ProjectReference Include="..\Atypical.VirtualFileSystem.Core\Atypical.VirtualFileSystem.Core.csproj" />
     <ProjectReference Include="..\Atypical.VirtualFileSystem.Providers.Abstractions\Atypical.VirtualFileSystem.Providers.Abstractions.csproj" />
   </ItemGroup>

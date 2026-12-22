@@ -96,7 +96,7 @@ Console.WriteLine(vfs.GetTree());
 | DI | Microsoft.Extensions.DependencyInjection |
 | CLI (Demo) | Spectre.Console |
 | Testing | xUnit |
-| Build | dotnet CLI / Nuke |
+| Build | [Isotope](https://github.com/Atypical-Consulting/Isotope) (`build.cs`) |
 
 ## Getting Started
 
@@ -124,7 +124,7 @@ Or add a package reference to your project file:
 ```bash
 git clone https://github.com/Atypical-Consulting/VirtualFileSystem.git
 cd VirtualFileSystem
-dotnet build
+dotnet run build.cs -- test   # needs the .NET 11 SDK; no target lists them all
 ```
 
 ## Usage

@@ -4,6 +4,7 @@
         <!-- Libraries multi-target here (ADR 0001); the empty TargetFramework stops the root props from forcing a single target. -->
         <TargetFramework></TargetFramework>
         <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+        <IsAotCompatible>true</IsAotCompatible>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
     </PropertyGroup>
@@ -12,12 +13,13 @@
     <ItemGroup>
         <None Include="../../Logo.png" Pack="true" PackagePath="" />
         <None Include="../../LICENSE" Pack="true" PackagePath="" />
+        <None Include="../../README.md" Pack="true" PackagePath="" />
     </ItemGroup>
 
     <!-- Dependencies -->
     <ItemGroup>
-        <PackageReference Include="Octokit" Version="14.0.0" />
-        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+        <PackageReference Include="Octokit" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
     </ItemGroup>
 
     <!-- Project references -->
@@ -30,7 +32,8 @@
     <PropertyGroup>
         <PackageId>Atypical.VirtualFileSystem.GitHub</PackageId>
         <PackageIcon>Logo.png</PackageIcon>
-        <PackageLicenseFile>LICENSE</PackageLicenseFile>
+        <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
         <Authors>Philippe Matray</Authors>
         <Company>Atypical Consulting SRL</Company>
         <Product>Virtual File System - GitHub Extension</Product>

@@ -33,14 +33,8 @@ jobs:
         dotnet-version: |
           10.0.x
           11.0.x
-    - name: Restore dependencies
-      run: dotnet restore
-      
-    - name: Build Project
-      run: dotnet build --no-restore
-      
-    - name: Run Unit Tests
-      run: dotnet test --no-build --verbosity normal --collect:"XPlat Code Coverage"
-      
+    - name: Build and Test, with Code Coverage
+      run: dotnet run build.cs -- test
+
     - name: Upload Code Coverage
       uses: codecov/codecov-action@v7

@@ -6,6 +6,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ### Build and Test
 ```bash
+# What CI runs: restore, compile, test and pack through build.cs (Isotope, ADR 0039)
+dotnet run build.cs -- test pack
+
 # Restore dependencies
 dotnet restore
 
@@ -29,6 +32,7 @@ dotnet build src/Atypical.VirtualFileSystem.Core/
 ```
 
 ### Requirements
+- Package versions live in the root Directory.Packages.props (central package management), never in a csproj
 - .NET SDK 10.0.x (pinned by global.json; rollForward latestMinor)
 - Class libraries multi-target .NET 9.0 and .NET 10.0 (see Directory.Build.props);
   the Blazor demo app and Benchmarks project target .NET 10.0 only
