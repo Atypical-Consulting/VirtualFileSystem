@@ -4,45 +4,13 @@ on:
   push:
     tags:
       - v*
+  # release-please.yml starts it on the tag it has just created. Started on a branch, it is a dry run:
+  # it tests and packs, and the login and push steps are skipped.
+  workflow_dispatch:
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    env:
-      BUILD_CONFIG: 'Release'
-      SOLUTION: 'Atypical.VirtualFileSystem.sln'
-
-    steps:
-      - uses: actions/checkout@v7
-
-      - name: Setup .NET SDK
-        uses: actions/setup-dotnet@v5
-        with:
-          # 10.0.x: the net10.0 legs and DefaultDocumentation's tool need the .NET 10 runtime
-          dotnet-version: |
-            10.0.x
-            11.0.x
-      - name: Cache NuGet packages
-        uses: actions/cache@v6
-        with:
-          path: ~/.nuget/packages
-          key: ${{ runner.os }}-nuget-${{ hashFiles('**/packages.lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-nuget-
-
-      - name: Restore dependencies
-        run: dotnet restore
-
-      - name: Build
-        run: dotnet build $SOLUTION --configuration $BUILD_CONFIG --no-restore
-
   test:
-    needs: build
     runs-on: ubuntu-latest
-
-    env:
-      BUILD_CONFIG: 'Release'
 
     steps:
       - uses: actions/checkout@v7
@@ -55,7 +23,7 @@ jobs:
             10.0.x
             11.0.x
       - name: Run Test
-        run: dotnet test --configuration $BUILD_CONFIG --verbosity normal
+        run: dotnet run build.cs -- test
 
   publish:
     needs: test
@@ -84,25 +52,23 @@ jobs:
             10.0.x
             11.0.x
       # The version comes from the tag, overriding the hard-coded <Version> in
-      # Directory.Build.props — without -p:Version every tag would publish that literal instead.
+      # Directory.Build.props — without --version every tag would publish that literal instead.
       - name: Pack
-        run: |
-          dotnet pack src/Atypical.VirtualFileSystem.Core/Atypical.VirtualFileSystem.Core.csproj \
-            --configuration Release -p:Version=$BUILD_VERSION --output ./artifacts
-          dotnet pack src/Atypical.VirtualFileSystem.GitHub/Atypical.VirtualFileSystem.GitHub.csproj \
-            --configuration Release -p:Version=$BUILD_VERSION --output ./artifacts
+        run: dotnet run build.cs -- pack --version "$BUILD_VERSION"
 
       # Trusted Publishing: exchanges the OIDC token for a NuGet key valid ~1 hour, so no
       # long-lived secret is stored. Requires a Trusted Publishing policy on nuget.org covering
-      # Atypical.VirtualFileSystem and Atypical.VirtualFileSystem.GitHub, naming this repository
-      # and publish-to-nuget.yml, plus the NUGET_USER secret (the nuget.org profile name).
+      # the three packages that build.cs packs, naming this repository and publish-to-nuget.yml, plus the NUGET_USER secret (the nuget.org profile name).
       - name: NuGet login (OIDC -> short-lived key)
         id: nuget-login
+        if: github.ref_type == 'tag'
         uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0
         with:
           user: ${{ secrets.NUGET_USER }}
 
+      # Also sends the .snupkg that sits beside each package (ADR 0045).
       - name: Publish to NuGet
+        if: github.ref_type == 'tag'
         run: |
           dotnet nuget push "./artifacts/*.nupkg" \
             --api-key "${{ steps.nuget-login.outputs.NUGET_API_KEY }}" \

@@ -7,7 +7,7 @@
 <!-- Badges: Row 1 — Identity -->
 [![Atypical-Consulting - VirtualFileSystem](https://img.shields.io/static/v1?label=Atypical-Consulting&message=VirtualFileSystem&color=blue&logo=github)](https://github.com/Atypical-Consulting/VirtualFileSystem "Go to GitHub repo")
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
-[![.NET](https://img.shields.io/badge/.NET-9.0%20%7C%2010.0-purple?logo=dotnet)](https://dotnet.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-purple?logo=dotnet)](https://dotnet.microsoft.com/)
 [![stars - VirtualFileSystem](https://img.shields.io/github/stars/Atypical-Consulting/VirtualFileSystem?style=social)](https://github.com/Atypical-Consulting/VirtualFileSystem)
 [![forks - VirtualFileSystem](https://img.shields.io/github/forks/Atypical-Consulting/VirtualFileSystem?style=social)](https://github.com/Atypical-Consulting/VirtualFileSystem)
 
@@ -90,19 +90,19 @@ Console.WriteLine(vfs.GetTree());
 | Layer | Technology |
 |-------|-----------|
 | Language | C# 13 |
-| Runtime | .NET 9.0 / .NET 10.0 |
+| Runtime | .NET 10.0 / .NET 11.0 |
 | UI (Demo) | Blazor Server + Tailwind CSS |
 | GitHub Integration | Octokit 14.x |
 | DI | Microsoft.Extensions.DependencyInjection |
 | CLI (Demo) | Spectre.Console |
 | Testing | xUnit |
-| Build | dotnet CLI / Nuke |
+| Build | [Isotope](https://github.com/Atypical-Consulting/Isotope) (`build.cs`) |
 
 ## Getting Started
 
 ### Prerequisites
 
-- .NET 9.0 or higher (.NET 10.0 recommended)
+- .NET 10.0 or higher (the .NET 11 SDK to build from source)
 - A C# IDE (Visual Studio, Rider, VS Code)
 
 ### Installation
@@ -115,16 +115,18 @@ dotnet add package Atypical.VirtualFileSystem
 
 Or add a package reference to your project file:
 
+<!-- x-release-please-start-version -->
 ```xml
 <PackageReference Include="Atypical.VirtualFileSystem" Version="0.5.0" />
 ```
+<!-- x-release-please-end -->
 
 **Option 2 — From Source**
 
 ```bash
 git clone https://github.com/Atypical-Consulting/VirtualFileSystem.git
 cd VirtualFileSystem
-dotnet build
+dotnet run build.cs -- test   # needs the .NET 11 SDK; no target lists them all
 ```
 
 ## Usage

@@ -4,6 +4,7 @@
         <!-- Libraries multi-target here (ADR 0001); the empty TargetFramework stops the root props from forcing a single target. -->
         <TargetFramework></TargetFramework>
         <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+        <IsAotCompatible>true</IsAotCompatible>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
         <DefaultDocumentationFolder>../../docs/api</DefaultDocumentationFolder>
@@ -20,18 +21,18 @@
     
     <!-- Development dependencies -->
     <ItemGroup>
-      <PackageReference Include="DefaultDocumentation" Version="1.2.5">
+      <PackageReference Include="DefaultDocumentation">
         <PrivateAssets>all</PrivateAssets>
         <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       </PackageReference>
-      <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+      <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
     </ItemGroup>
 
     <!-- NuGet metadata -->
     <PropertyGroup>
       <PackageId>Atypical.VirtualFileSystem</PackageId>
       <PackageIcon>Logo.png</PackageIcon>
-      <PackageLicenseFile>LICENSE</PackageLicenseFile>
+      <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
       <PackageReadmeFile>README.md</PackageReadmeFile>
       <Authors>Philippe Matray</Authors>
       <Company>Atypical Consulting SRL</Company>
@@ -41,18 +42,13 @@
         When writing applications in .NET, you often need to write or read the contents of a file. .NET provides `System.IO` namespace dedicated to this purpose. But how do we deal with the filesystem when testing our code?
         "Virtual File System" is an attempt to solve this problem. Currently, this library is at an early stage of development. If you need additional functionality, I invite you to open an issue to discuss it.
       </Description>
-      <PackageTags>virtual filesystem;testing;core;net10</PackageTags>
-      <Copyright>Copyright (c) 2022-2025 Atypical Consulting SRL</Copyright>
+      <PackageTags>virtual filesystem;testing;core</PackageTags>
+      <Copyright>Copyright (c) 2022-2026 Atypical Consulting SRL</Copyright>
       <PackageProjectUrl>https://github.com/Atypical-Consulting/VirtualFileSystem</PackageProjectUrl>
       <RepositoryUrl>https://github.com/Atypical-Consulting/VirtualFileSystem.git</RepositoryUrl>
       <RepositoryType>git</RepositoryType>
-      <RepositoryBranch>main</RepositoryBranch>
-      <PackageReleaseNotes>
-        ## Changes
-
-        - Add support for .NET 10.0
-        - Drop support for .NET 8.0
-      </PackageReleaseNotes>
+      <RepositoryBranch>dev</RepositoryBranch>
+      <PackageReleaseNotes>https://github.com/Atypical-Consulting/VirtualFileSystem/blob/dev/CHANGELOG.md</PackageReleaseNotes>
       <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
       <PackageLanguage>en-US</PackageLanguage>
     </PropertyGroup>

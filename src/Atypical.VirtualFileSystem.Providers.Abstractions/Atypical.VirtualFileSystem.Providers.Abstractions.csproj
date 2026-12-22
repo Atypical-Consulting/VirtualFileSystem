@@ -3,8 +3,37 @@
     <!-- Libraries multi-target here (ADR 0001); the empty TargetFramework stops the root props from forcing a single target. -->
     <TargetFramework></TargetFramework>
     <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+    <IsAotCompatible>true</IsAotCompatible>
     <RootNamespace>Atypical.VirtualFileSystem.Providers.Abstractions</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Ship the comments that exist; not every public member has one yet. -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../Logo.png" Pack="true" PackagePath="" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="" />
+    <None Include="../../README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+  <!-- NuGet metadata. Published because Atypical.VirtualFileSystem.GitHub depends on it. -->
+  <PropertyGroup>
+    <PackageId>Atypical.VirtualFileSystem.Providers.Abstractions</PackageId>
+    <PackageIcon>Logo.png</PackageIcon>
+    <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Authors>Philippe Matray</Authors>
+    <Product>Virtual File System - Storage Provider Abstractions</Product>
+    <Description>Contracts for the storage providers of Atypical.VirtualFileSystem: import files from a remote storage and write changes back to it.</Description>
+    <PackageTags>virtual filesystem;storage;provider;abstractions</PackageTags>
+    <Copyright>Copyright (c) 2022-2026 Atypical Consulting SRL</Copyright>
+    <PackageProjectUrl>https://github.com/Atypical-Consulting/VirtualFileSystem</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Atypical-Consulting/VirtualFileSystem.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryBranch>dev</RepositoryBranch>
+    <PackageReleaseNotes>https://github.com/Atypical-Consulting/VirtualFileSystem/blob/dev/CHANGELOG.md</PackageReleaseNotes>
+  </PropertyGroup>
+
   <ItemGroup>
     <ProjectReference Include="..\Atypical.VirtualFileSystem.Core\Atypical.VirtualFileSystem.Core.csproj" />
   </ItemGroup>
