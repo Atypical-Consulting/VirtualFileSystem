@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-dotnet@v5
+      - uses: actions/setup-dotnet@v6
         with:
           # 10.0.x: the net10.0 legs and DefaultDocumentation's tool need the .NET 10 runtime
           dotnet-version: |
