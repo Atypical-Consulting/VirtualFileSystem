@@ -4,7 +4,7 @@ namespace Atypical.VirtualFileSystem.DemoCli.Commands;
 
 public class BugDeleteFolder : Command
 {
-    protected override int Execute(CommandContext context, CancellationToken cancellationToken)
+    public override int Execute(CommandContext context, CancellationToken cancellationToken)
     {
         // Create a virtual file system
         var factory = new VirtualFileSystemFactory();
