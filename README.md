@@ -117,7 +117,7 @@ Or add a package reference to your project file:
 
 <!-- x-release-please-start-version -->
 ```xml
-<PackageReference Include="Atypical.VirtualFileSystem" Version="0.5.0" />
+<PackageReference Include="Atypical.VirtualFileSystem" Version="0.6.0" />
 ```
 <!-- x-release-please-end -->
 
